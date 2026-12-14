@@ -3,7 +3,7 @@ module github.com/carabiner-dev/revex
 go 1.26.0
 
 require (
-	github.com/openvex/go-vex v0.2.9
+	github.com/openvex/go-vex v0.2.10
 	github.com/package-url/packageurl-go v0.1.7
 	github.com/spf13/cobra v1.10.2
 	sigs.k8s.io/release-utils v0.12.5
